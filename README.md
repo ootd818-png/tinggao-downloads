@@ -2,7 +2,7 @@
 
 把有权使用的录音、视频和文字整理成可检索的稿件，在同一个资料库里回听、记灵感、写稿和比较版本。**只想手写或整理文字，装 Mac 版就能开始，无需 Codex、手机或模型账号。**
 
-## 下载 3.1 Beta 1
+## 下载 3.2 Beta 1
 
 **[第一次使用？打开分步配置手册](SETUP.md)**
 
@@ -10,23 +10,30 @@
 
 | 设备 | 安装包 | 安装前请看 |
 | --- | --- | --- |
-| Mac | [下载 DMG · 约 99 MiB](https://github.com/ootd818-png/tinggao-downloads/releases/download/v3.1.0-beta.1/Tinggao-3.1.0-beta.1-mac-arm64.dmg) | Apple 芯片，macOS 14 或以上。使用本地临时签名，未经 Apple 公证。 |
-| Android | [下载 APK · 约 301 KiB](https://github.com/ootd818-png/tinggao-downloads/releases/download/v3.1.0-beta.1/Tinggao-3.1.0-beta.1-android.apk) | Android 8.0 或以上，需系统 WebView。依赖自己的 Mac 和专用连接，无法单机使用。 |
+| Mac | [下载 DMG · 约 99 MiB](https://github.com/ootd818-png/tinggao-downloads/releases/download/v3.2.0-beta.1/Tinggao-3.2.0-beta.1-mac-arm64.dmg) | Apple 芯片，macOS 14 或以上。使用本地临时签名，未经 Apple 公证。 |
+| Android | [下载 APK · 约 321 KiB](https://github.com/ootd818-png/tinggao-downloads/releases/download/v3.2.0-beta.1/Tinggao-3.2.0-beta.1-android.apk) | Android 8.0 或以上，需系统 WebView。依赖自己的 Mac 和专用连接，无法单机使用。 |
 
-[查看完整版本记录](https://github.com/ootd818-png/tinggao-downloads/releases) · [核对文件 SHA-256](https://github.com/ootd818-png/tinggao-downloads/releases/download/v3.1.0-beta.1/SHA256SUMS.txt) · [第三方许可与 FFmpeg 源码](https://github.com/ootd818-png/tinggao-downloads/releases/download/v3.1.0-beta.1/ThirdParty-3.1.zip)
+[查看完整版本记录](https://github.com/ootd818-png/tinggao-downloads/releases) · [核对文件 SHA-256](https://github.com/ootd818-png/tinggao-downloads/releases/download/v3.2.0-beta.1/SHA256SUMS.txt) · [第三方许可与 FFmpeg 源码](https://github.com/ootd818-png/tinggao-downloads/releases/download/v3.2.0-beta.1/ThirdParty-3.2.zip)
 
 > **安卓用户先读**　需要自行准备 ZeroNews 专用 HTTPS 隧道和 Mac 资料库授权。请先看[隧道规格、首次配置与扫码验收](SETUP.md#phone)。本版要求指定域名后缀及 2 Mbps 带宽，第三方可能收费。仅安装两个包无法完成首次绑定。只用 Mac 可跳过这一步。
+
+## 3.2 新功能
+
+- **手机分享视频**　在安卓分享菜单选「听稿」并确认，或点「＋ → 粘贴抖音链接 → 加入稿件库」。Mac 使用本机环境采集和按句转写。Mac 离线时手机会保存待发链接，连回后自动补交。[看进度和排错](SETUP.md#receive)
+- **追更抖音博主**　在「博主画像」点亮铃铛即可加入，Mac 的「每日追更」支持全选。首次只看近 24 小时，之后每天北京时间 09:00 起检查。[设置追更](SETUP.md#follow)
+- **删除灵感**　安卓向右滑露出「删除」，Mac 点垃圾桶，确认后才删除。已关联的草稿和历史版本会保留。[操作与边界](SETUP.md#remove)
+- **双端更新**　两端都能检查新版本、核验下载，安卓可选系统通知。3.1 首次升级需手动下载，请覆盖安装、保留原绑定。[升级与恢复](SETUP.md#upgrade)
 
 ## 第一次打开 Mac 版
 
 1. 在苹果菜单的「关于本机」核对芯片和系统版本。Intel Mac、Windows、iPhone 暂无对应安装包。
 2. 下载上表的 DMG。在「下载」文件夹中保存安装包，打开终端执行下方命令，将输出与上方校验清单里同名文件的摘要比较。若校验不符，停止安装。GitHub 的 Source code 压缩包只含下载页资料。
 3. 打开 DMG，把「听稿」拖进「应用程序」，弹出镜像，再从「应用程序」打开。若系统阻止运行，请先核对来源和校验值。请勿关闭系统保护。
-4. 全新安装从空库开始。升级前先保存两端编辑、备份资料库，完全退出旧版及旧的「听稿手机连接」。同一 Mac 账户会沿用 3.0 的资料库。
+4. 全新安装从空库开始。升级前先保存两端编辑、备份资料库，完全退出旧版及旧的「听稿手机连接」。同一 Mac 账户沿用 3.0 或 3.1 的资料库。
 
 ```sh
 cd ~/Downloads
-shasum -a 256 Tinggao-3.1.0-beta.1-*
+shasum -a 256 Tinggao-3.2.0-beta.1-*
 ```
 
 ## 用一篇稿子走一遍
@@ -77,7 +84,7 @@ shasum -a 256 Tinggao-3.1.0-beta.1-*
 | 准备换电脑或回退 | 两端保存并关闭手机连接。在「备份与迁移」导出 `.tinggao`，在目标端先暂存并核对数量，再切换整库。保留原库直到验收完毕。 |
 | 模型超时或扣费未知 | 先看「用量」和服务商账单，核对成功项再决定是否续跑。 |
 
-**备份未加密。** 请单独安全保管。备份包含已保存的稿件、可用复听音轨、灵感、档案和草稿。原视频、待处理原件、设备密钥、服务配置、API 凭据、隧道、浏览器会话、模型和用量记录需另外管理。不要把备份、密钥、配对码或私人稿件发到公开页面。
+**备份未加密。** 请单独安全保管。备份包含已保存的稿件、可用复听音轨、灵感、档案和草稿。自动追更授权、手机提交历史、待发链接、原视频、待处理原件、设备密钥、服务配置、API 凭据、隧道、浏览器会话、模型和用量记录需另外管理。不要把备份、密钥、配对码或私人稿件发到公开页面。
 
 ## 发行与服务范围
 
