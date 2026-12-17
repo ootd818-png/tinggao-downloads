@@ -4,6 +4,10 @@
 
 ## 下载 3.1 Beta 1
 
+**[第一次使用？打开分步配置手册](SETUP.md)**
+
+[Mac 安装受阻](SETUP.md#mac) · [语音转文字](SETUP.md#speech) · [配置自己的 API](SETUP.md#api) · [抖音链接导入](SETUP.md#ego) · [安卓隧道与授权](SETUP.md#phone)
+
 | 设备 | 安装包 | 安装前请看 |
 | --- | --- | --- |
 | Mac | [下载 DMG · 约 99 MiB](https://github.com/ootd818-png/tinggao-downloads/releases/download/v3.1.0-beta.1/Tinggao-3.1.0-beta.1-mac-arm64.dmg) | Apple 芯片，macOS 14 或以上。使用本地临时签名，未经 Apple 公证。 |
@@ -11,7 +15,7 @@
 
 [查看完整版本记录](https://github.com/ootd818-png/tinggao-downloads/releases) · [核对文件 SHA-256](https://github.com/ootd818-png/tinggao-downloads/releases/download/v3.1.0-beta.1/SHA256SUMS.txt) · [第三方许可与 FFmpeg 源码](https://github.com/ootd818-png/tinggao-downloads/releases/download/v3.1.0-beta.1/ThirdParty-3.1.zip)
 
-> **安卓用户先读**　这版只适合已在自己 Mac 上配置好 ZeroNews 专用 HTTPS 隧道并完成本机资料库授权的用户。安装包不含隧道客户端配置、账号或授权文件，应用内暂时没有从零开通的向导。仅安装两个包无法完成首次绑定。缺少这些条件时，可先独立使用 Mac 版。
+> **安卓用户先读**　需要自行准备 ZeroNews 专用 HTTPS 隧道和 Mac 资料库授权。请先看[隧道规格、首次配置与扫码验收](SETUP.md#phone)。本版要求指定域名后缀及 2 Mbps 带宽，第三方可能收费。仅安装两个包无法完成首次绑定。只用 Mac 可跳过这一步。
 
 ## 第一次打开 Mac 版
 
