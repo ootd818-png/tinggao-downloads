@@ -2,7 +2,7 @@
 
 把有权使用的录音、视频和文字整理成可检索的稿件，在同一个资料库里回听、记灵感、写稿和比较版本。**只想手写或整理文字，装 Mac 版就能开始，无需 Codex、手机或模型账号。**
 
-## 下载 3.5 Beta 1
+## 下载 3.6 Beta 1
 
 **[第一次使用？打开分步配置手册](SETUP.md)**
 
@@ -10,32 +10,32 @@
 
 | 设备 | 安装包 | 安装前请看 |
 | --- | --- | --- |
-| Mac | [下载 DMG · 约 99 MiB](https://github.com/ootd818-png/tinggao-downloads/releases/download/v3.5.0-beta.1/Tinggao-3.5.0-beta.1-mac-arm64.dmg) | Apple 芯片，macOS 14 或以上。使用本地临时签名，未经 Apple 公证。 |
-| Android | [下载 APK · 约 346 KiB](https://github.com/ootd818-png/tinggao-downloads/releases/download/v3.5.0-beta.1/Tinggao-3.5.0-beta.1-android.apk) | Android 8.0 或以上，需系统 WebView。依赖自己的 Mac 和专用连接，无法单机使用。 |
+| Mac | [下载 DMG · 约 99 MiB](https://github.com/ootd818-png/tinggao-downloads/releases/download/v3.6.0-beta.1/Tinggao-3.6.0-beta.1-mac-arm64.dmg) | Apple 芯片，macOS 14 或以上。使用本地临时签名，未经 Apple 公证。 |
+| Android | [下载 APK · 约 350 KiB](https://github.com/ootd818-png/tinggao-downloads/releases/download/v3.6.0-beta.1/Tinggao-3.6.0-beta.1-android.apk) | Android 8.0 或以上，需系统 WebView。依赖自己的 Mac 和专用连接，无法单机使用。 |
 
-[查看完整版本记录](https://github.com/ootd818-png/tinggao-downloads/releases) · [核对文件 SHA-256](https://github.com/ootd818-png/tinggao-downloads/releases/download/v3.5.0-beta.1/SHA256SUMS.txt) · [第三方许可与 FFmpeg 源码](https://github.com/ootd818-png/tinggao-downloads/releases/download/v3.5.0-beta.1/ThirdParty-3.5.zip)
+[查看完整版本记录](https://github.com/ootd818-png/tinggao-downloads/releases) · [核对文件 SHA-256](https://github.com/ootd818-png/tinggao-downloads/releases/download/v3.6.0-beta.1/SHA256SUMS.txt) · [第三方许可与 FFmpeg 源码](https://github.com/ootd818-png/tinggao-downloads/releases/download/v3.6.0-beta.1/ThirdParty-3.6.zip)
 
 > **安卓用户先读**　需要自行准备 ZeroNews 专用 HTTPS 隧道和 Mac 资料库授权。请先看[隧道规格、首次配置与扫码验收](SETUP.md#phone)。本版要求指定域名后缀及 2 Mbps 带宽，第三方可能收费。仅安装两个包无法完成首次绑定。只用 Mac 可跳过这一步。
 
-## 3.5 新功能
+## 3.6 更新内容
 
-- **手机批量导入**　点「＋ → 粘贴抖音链接」，可粘贴多段分享文字。自动提取链接并去重，一次最多预览 30 条作品，勾选后确认导入。主页请单独预览。[链接预览](SETUP.md#receive)
-- **手机逐篇看点赞**　博主画像的「数据图表 → 成长轨迹」按发布时间排列每篇作品，点选看详情。超过 30 篇带日期的作品时可以放大。缺少数据时保留断点。[画像与图表](SETUP.md#follow)
-- **手机画像导航**　首页四个入口同色。进入详情后，只高亮当前栏目。
-- **Mac 可选豆包工作**　在「API → 模型连接」主动检测模型和推理强度，按需分配给蒸馏、写稿等 12 类文字任务。需自行安装兼容 CLI 并登录。原有 API 与手动功能可独立使用。[启用和停用](SETUP.md#doubao)
+- **手机稿件库**　排序菜单新增「最近上传」，按作品首次进入处理队列的时间倒序显示。搜索后也能按这个顺序翻页。想按作品在平台发布的时间查看，选「最近发布」。
+- **链接导入与进度**　修复抖音主页预载其他作品时可能干扰单篇采集的问题。重复预览会区分处理中、处理失败和已出稿。安卓「处理队列」优先列出未完成任务，失败后可在 Mac 重试。
+- **选题推荐**　按标题筛选，补充说明只影响排序。每个选题自动推荐合计最多 10 条，匹配不足时可以为空。手动选择不受这 10 条限制。短问句可能误推，带人群限定的标题可能漏推，建议核对后再选用。
+- **Mac 拟大纲**　豆包工作返回的大纲可以包含换行、全角空格。单项整理后最多 120 字，超长会提示具体字段并保留原稿。
 
-**升级顺序**　先保存两端编辑并备份，建议先更新 Mac，再在原手机上覆盖安装。批量预览需要双端都支持 3.5。请保留原应用数据与绑定。[双端升级](SETUP.md#upgrade)
+**升级顺序**　先保存两端编辑并备份，建议先更新 Mac，再在原手机上覆盖安装 APK。请保留原应用数据和绑定。手机「最近上传」和未完成任务优先显示需要双端均升级至 3.6。[双端升级](SETUP.md#upgrade)
 
 ## 第一次打开 Mac 版
 
 1. 在苹果菜单的「关于本机」核对芯片和系统版本。Intel Mac、Windows、iPhone 暂无对应安装包。
 2. 下载上表的 DMG。在「下载」文件夹中保存安装包，打开终端执行下方命令，将输出与上方校验清单里同名文件的摘要比较。若校验不符，停止安装。GitHub 的 Source code 压缩包只含下载页资料。
 3. 打开 DMG，把「听稿」拖进「应用程序」，弹出镜像，再从「应用程序」打开。若系统阻止运行，请先核对来源和校验值。请勿关闭系统保护。
-4. 全新安装从空库开始。升级前先保存两端编辑、备份资料库，完全退出旧版及旧的「听稿手机连接」。同一 Mac 账户沿用 3.0 至 3.4 的资料库。
+4. 全新安装从空库开始。升级前先保存两端编辑、备份资料库，完全退出旧版及旧的「听稿手机连接」。同一 Mac 账户沿用 3.0 至 3.5 的资料库。
 
 ```sh
 cd ~/Downloads
-shasum -a 256 Tinggao-3.5.0-beta.1-*
+shasum -a 256 Tinggao-3.6.0-beta.1-*
 ```
 
 ## 用一篇稿子走一遍
