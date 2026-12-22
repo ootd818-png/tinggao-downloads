@@ -1,4 +1,4 @@
-# 听稿 3.6 Beta 1 配置手册
+# 听稿 3.7 Beta 1 配置手册
 
 [返回下载页](README.md)　·　[安装与首次打开](#mac)　·　[转写](#speech)　·　[AI 接口](#api)　·　[抖音导入](#ego)　·　[安卓与隧道](#phone)
 
@@ -31,10 +31,10 @@
 ## 1　安装 Mac 版，保存第一篇草稿
 
 1. 苹果菜单 → 关于本机，确认是 Apple 芯片、macOS 14 或更高版本。升级用户先保存两端编辑，在「备份与迁移」导出备份，退出旧应用及旧的手机连接组件。
-2. 从[同一个版本页](https://github.com/ootd818-png/tinggao-downloads/releases/tag/v3.6.0-beta.1)下载 DMG 和 SHA256SUMS.txt。保持原文件名放进「下载」。打开「终端」，执行下面一行。显示 `OK` 才继续。若文件名多了序号，先确认下载的是哪个文件。
+2. 从[同一个版本页](https://github.com/ootd818-png/tinggao-downloads/releases/tag/v3.7.0-beta.1)下载 DMG 和 SHA256SUMS.txt。保持原文件名放进「下载」。打开「终端」，执行下面一行。显示 `OK` 才继续。若文件名多了序号，先确认下载的是哪个文件。
 
 ```sh
-cd "$HOME/Downloads" && grep '  Tinggao-3.6.0-beta.1-mac-arm64.dmg$' SHA256SUMS.txt | shasum -a 256 -c -
+cd "$HOME/Downloads" && grep '  Tinggao-3.7.0-beta.1-mac-arm64.dmg$' SHA256SUMS.txt | shasum -a 256 -c -
 ```
 
 3. 打开 DMG，拖动「听稿」到「应用程序」，弹出镜像，从「应用程序」启动。**本版是本地临时签名，未经 Apple 公证。** 校验值一致只能说明文件与发布物一致。
@@ -122,7 +122,7 @@ cd "$HOME/Downloads" && grep '  Tinggao-3.6.0-beta.1-mac-arm64.dmg$' SHA256SUMS.
 <a id="phone"></a>
 ## 5　让安卓连接自己的 Mac
 
-**这是可选的进阶设置。** 3.6 Beta 1 的 APK 依赖运行中的 Mac。仅在同一 Wi-Fi、只安装 APK、使用其他隧道或填入普通公网地址，都无法通过本版检查。开始前核对套餐是否有 2 Mbps 空余带宽和可用域名。平台可能收费，不要为了测试更改已有业务隧道。
+**这是可选的进阶设置。** 3.7 Beta 1 的 APK 依赖运行中的 Mac。仅在同一 Wi-Fi、只安装 APK、使用其他隧道或填入普通公网地址，都无法通过本版检查。开始前核对套餐是否有 2 Mbps 空余带宽和可用域名。平台可能收费，不要为了测试更改已有业务隧道。
 
 ### 5.1　准备专用客户端
 
@@ -160,7 +160,7 @@ Z="$HOME/Library/Application Support/app.tinggao.zeronews-preview"
 
 在 ZeroNews 控制台为上一步的**新客户端**创建并启用隧道。核对下表，记下自己的完整域名。若套餐或版本不提供这些选项，请先停在这里。无需开放路由器端口，也不要将本机服务绑定到所有网卡。
 
-| 项目 | 3.6 Beta 1 要求 |
+| 项目 | 3.7 Beta 1 要求 |
 | --- | --- |
 | 协议、模式、功能 | HTTPS，standard，raw |
 | 域名 | 平台分配的小写子域名，以 `.takin.cc` 结尾，不用自定义域名 |
@@ -175,7 +175,7 @@ Z="$HOME/Library/Application Support/app.tinggao.zeronews-preview"
 
 需要 Python 3.9 或更高版本。先执行 `python3 --version`，缺少可从 [Python 官网](https://www.python.org/downloads/macos/) 安装。确认听稿已完全退出且没有切库操作。
 
-[先查看首次授权脚本](pair-mac.py)。3.6 沿用 3.1 的首次授权脚本和本机格式。已有有效授权请跳过本节。脚本核对客户端、文件权限、当前资料库标识及唯一隧道。只有在你输入匹配的完整域名后，才会在本机专用目录创建 `endpoint.json` 和 `personal-access.json`。不会上传稿件或读取数据库正文。下载命令会核对脚本摘要，不能替代对客户端来源的核对。
+[先查看首次授权脚本](pair-mac.py)。3.7 沿用 3.1 的首次授权脚本和本机格式。已有有效授权请跳过本节。脚本核对客户端、文件权限、当前资料库标识及唯一隧道。只有在你输入匹配的完整域名后，才会在本机专用目录创建 `endpoint.json` 和 `personal-access.json`。不会上传稿件或读取数据库正文。下载命令会核对脚本摘要，不能替代对客户端来源的核对。
 
 ```sh
 (
@@ -192,7 +192,7 @@ Z="$HOME/Library/Application Support/app.tinggao.zeronews-preview"
 
 ### 5.4　配对和验收
 
-1. 在 Mac 点「手机 → 绑定安卓手机」。手机安装[同版本 APK](https://github.com/ootd818-png/tinggao-downloads/releases/download/v3.6.0-beta.1/Tinggao-3.6.0-beta.1-android.apk)，需 Android 8.0 或以上、可用的系统 WebView。只给本次下载来源安装权限，装完可收回。
+1. 在 Mac 点「手机 → 绑定安卓手机」。手机安装[同版本 APK](https://github.com/ootd818-png/tinggao-downloads/releases/download/v3.7.0-beta.1/Tinggao-3.7.0-beta.1-android.apk)，需 Android 8.0 或以上、可用的系统 WebView。只给本次下载来源安装权限，装完可收回。
 2. 用听稿应用内扫码功能扫描 Mac 二维码，5 分钟内有效。确认两端三组设备指纹完全相同，再在 Mac 点「确认绑定」。不要分享二维码。
 3. 手机上新建一条无敏感信息的测试灵感并保存，在 Mac 刷新确认。关闭再打开手机应用，确认能重连。外出前再用移动网络检查一次，保持 Mac 唤醒、联网且听稿运行。
 4. 每次只能长期绑定一部手机。丢失或换机时在 Mac「手机 → 解除绑定或换机」。备份或切库前保存两端编辑并关闭连接。回到获准的原库后点「恢复连接」。
@@ -211,6 +211,10 @@ Z="$HOME/Library/Application Support/app.tinggao.zeronews-preview"
 
 <a id="receive"></a>
 ## 6　粘贴作品链接或博主主页
+
+- **单条优先出稿**　批量处理期间，新分享或单独提交的作品优先排队。当前转写完成后再切换。初稿出来就能阅读、搜索和回听。
+- **按需精校**　批量任务先在 Mac 本机转写。精校默认关闭，需在 Mac 授权后才会把疑点合批送给选定服务。原声另需授权。保留原稿、时间码和人工修改，可回看修订。外部服务可能产生费用。
+- **拆稿与评论**　拆稿标明来源，主题分类和写作建议分开显示。评论逐条编号，长文自动换行。
 
 1. **安卓**　点「＋ → 粘贴抖音链接」，或在系统分享菜单选「听稿」。双端均为 3.5 或以上版本时，可粘贴多段分享文字，去重后最多预览 30 条作品，勾选后确认。返回可继续编辑原文。批量不取评论，不能离线暂存。主页请单独粘贴。连接旧版 Mac 时请先试单条。**Mac**　点「添加作品 → 抖音链接」，还可以分行粘贴多个作品链接。一次只预览一位博主。
 2. **点「预览作品」**　用 Mac 上的 Ego Lite 和已登录的抖音账号读取。分享只填入链接。预览不会添加稿件、关注博主或启动转写。链接与清单临时保存在 Mac，可在同一端重新打开最近的预览，6 小时后失效。

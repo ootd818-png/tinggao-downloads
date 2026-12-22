@@ -2,7 +2,7 @@
 
 把有权使用的录音、视频和文字整理成可检索的稿件，在同一个资料库里回听、记灵感、写稿和比较版本。**只想手写或整理文字，装 Mac 版就能开始，无需 Codex、手机或模型账号。**
 
-## 下载 3.6 Beta 1
+## 下载 3.7 Beta 1
 
 **[第一次使用？打开分步配置手册](SETUP.md)**
 
@@ -10,21 +10,20 @@
 
 | 设备 | 安装包 | 安装前请看 |
 | --- | --- | --- |
-| Mac | [下载 DMG · 约 99 MiB](https://github.com/ootd818-png/tinggao-downloads/releases/download/v3.6.0-beta.1/Tinggao-3.6.0-beta.1-mac-arm64.dmg) | Apple 芯片，macOS 14 或以上。使用本地临时签名，未经 Apple 公证。 |
-| Android | [下载 APK · 约 350 KiB](https://github.com/ootd818-png/tinggao-downloads/releases/download/v3.6.0-beta.1/Tinggao-3.6.0-beta.1-android.apk) | Android 8.0 或以上，需系统 WebView。依赖自己的 Mac 和专用连接，无法单机使用。 |
+| Mac | [下载 DMG · 约 99 MiB](https://github.com/ootd818-png/tinggao-downloads/releases/download/v3.7.0-beta.1/Tinggao-3.7.0-beta.1-mac-arm64.dmg) | Apple 芯片，macOS 14 或以上。使用本地临时签名，未经 Apple 公证。 |
+| Android | [下载 APK · 约 354 KiB](https://github.com/ootd818-png/tinggao-downloads/releases/download/v3.7.0-beta.1/Tinggao-3.7.0-beta.1-android.apk) | Android 8.0 或以上，需系统 WebView。依赖自己的 Mac 和专用连接，无法单机使用。 |
 
-[查看完整版本记录](https://github.com/ootd818-png/tinggao-downloads/releases) · [核对文件 SHA-256](https://github.com/ootd818-png/tinggao-downloads/releases/download/v3.6.0-beta.1/SHA256SUMS.txt) · [第三方许可与 FFmpeg 源码](https://github.com/ootd818-png/tinggao-downloads/releases/download/v3.6.0-beta.1/ThirdParty-3.6.zip)
+[查看完整版本记录](https://github.com/ootd818-png/tinggao-downloads/releases) · [核对文件 SHA-256](https://github.com/ootd818-png/tinggao-downloads/releases/download/v3.7.0-beta.1/SHA256SUMS.txt) · [第三方许可与 FFmpeg 源码](https://github.com/ootd818-png/tinggao-downloads/releases/download/v3.7.0-beta.1/ThirdParty-3.7.zip)
 
 > **安卓用户先读**　需要自行准备 ZeroNews 专用 HTTPS 隧道和 Mac 资料库授权。请先看[隧道规格、首次配置与扫码验收](SETUP.md#phone)。本版要求指定域名后缀及 2 Mbps 带宽，第三方可能收费。仅安装两个包无法完成首次绑定。只用 Mac 可跳过这一步。
 
-## 3.6 更新内容
+## 3.7 更新内容
 
-- **手机稿件库**　排序菜单新增「最近上传」，按作品首次进入处理队列的时间倒序显示。搜索后也能按这个顺序翻页。想按作品在平台发布的时间查看，选「最近发布」。
-- **链接导入与进度**　修复抖音主页预载其他作品时可能干扰单篇采集的问题。重复预览会区分处理中、处理失败和已出稿。安卓「处理队列」优先列出未完成任务，失败后可在 Mac 重试。
-- **选题推荐**　按标题筛选，补充说明只影响排序。每个选题自动推荐合计最多 10 条，匹配不足时可以为空。手动选择不受这 10 条限制。短问句可能误推，带人群限定的标题可能漏推，建议核对后再选用。
-- **Mac 拟大纲**　豆包工作返回的大纲可以包含换行、全角空格。单项整理后最多 120 字，超长会提示具体字段并保留原稿。
+- **单条优先出稿**　批量处理期间，新分享或单独提交的作品优先排队。当前转写完成后再切换。初稿出来就能阅读、搜索和回听。
+- **按需精校**　批量任务先在 Mac 本机转写。精校默认关闭，需在 Mac 授权后才会把疑点合批送给选定服务。原声另需授权。保留原稿、时间码和人工修改，可回看修订。外部服务可能产生费用。
+- **拆稿与评论**　拆稿标明来源，主题分类和写作建议分开显示。评论逐条编号，长文自动换行。
 
-**升级顺序**　先保存两端编辑并备份，建议先更新 Mac，再在原手机上覆盖安装 APK。请保留原应用数据和绑定。手机「最近上传」和未完成任务优先显示需要双端均升级至 3.6。[双端升级](SETUP.md#upgrade)
+**升级顺序**　先保存两端编辑并备份，建议先更新 Mac，再在原手机上覆盖安装 APK。请保留原应用数据和绑定。
 
 ## 第一次打开 Mac 版
 
@@ -35,7 +34,7 @@
 
 ```sh
 cd ~/Downloads
-shasum -a 256 Tinggao-3.6.0-beta.1-*
+shasum -a 256 Tinggao-3.7.0-beta.1-*
 ```
 
 ## 用一篇稿子走一遍
